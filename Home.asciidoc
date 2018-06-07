@@ -1,0 +1,5 @@
+Welcome to the The-first-light wiki!
+So hey there,
+My only aim was to make some basic C programs available for learners...
+Currently, I'm working on to basic printing statement, addition, if-else iteration and looping problems.
+Would be uploading soon!
